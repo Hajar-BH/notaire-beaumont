@@ -79,7 +79,7 @@ notaire-beaumont/
 
 ## Pages développées
 
-### `index.html` — Page d'accueil
+### `index.html` - Page d'accueil
 
 La page principale est organisée en sections distinctes :
 
@@ -94,7 +94,7 @@ La page principale est organisée en sections distinctes :
 - **Carte** — iframe OpenStreetMap pointant sur Lyon 2e
 - **Footer** — liens légaux, réseaux, coordonnées, copyright
 
-### `tarifs.html` — Simulateur de frais notariaux
+### `tarifs.html` - Simulateur de frais notariaux
 
 J'ai intégré un composant **React 18** chargé via CDN (sans Node.js ni webpack) pour proposer un simulateur interactif de frais notariaux :
 
@@ -111,7 +111,7 @@ Le composant `SimulatorApp` utilise :
 
 La modal affiche un récapitulatif complet avec case RGPD et état de succès après envoi.
 
-### `services/` — 6 pages de domaines
+### `services/` - 6 pages de domaines
 
 Chaque page service est structurée avec :
 - Un header hero propre à la spécialité
@@ -122,7 +122,7 @@ Chaque page service est structurée avec :
   ```
 - La navigation et le footer communs
 
-### `actualites/` — Blog filtrable
+### `actualites/` - Blog filtrable
 
 La page `actualites/index.html` embarque un système de filtre par catégorie entièrement en JavaScript vanilla :
 
@@ -174,7 +174,7 @@ Ces tokens sont également exportés en `design-tokens.json` au format **Figma T
 
 ---
 
-## JavaScript — Fonctionnalités
+## JavaScript - Fonctionnalités
 
 Le fichier `script.js` gère l'ensemble de l'interactivité sans dépendance externe :
 
