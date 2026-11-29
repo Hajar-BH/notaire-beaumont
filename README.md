@@ -1,6 +1,6 @@
 # Beaumont & Associés - Site Notarial
 
-> Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE ...WEB** (David Laverne).  
+> Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE ...WEB**.  
 > Développé par **Hajar Boumezgane**.
 
 🌐 **Démo live :** [https://hajar-bh.github.io/notaire-beaumont/](https://hajar-bh.github.io/notaire-beaumont/)
@@ -9,7 +9,7 @@
 
 ## Présentation du projet
 
-J'ai conçu et développé de bout en bout un site vitrine professionnel pour une étude notariale fictive, **Beaumont & Associés**, basée à Lyon. L'objectif était de produire un site complet, accessible, optimisé SEO, et déployable en statique — sans base de données ni back-end.
+J'ai conçu et développé de bout en bout un site vitrine professionnel pour une étude notariale fictive, **Beaumont & Associés**, basée à Lyon. L'objectif était de produire un site complet, accessible, optimisé SEO, et déployable en statique - sans base de données ni back-end.
 
 Le projet couvre : architecture multi-pages, design system cohérent, composants JavaScript interactifs, simulateur de frais notariaux en React, optimisation SEO/accessibilité, et intégration d'une carte OpenStreetMap.
 
