@@ -1,6 +1,6 @@
-# Beaumont & Associés — Site Notarial
+# Beaumont & Associés - Site Notarial
 
-> Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE CREATORWEB** (David Laverne).  
+> Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE ...WEB** (David Laverne).  
 > Développé par **Hajar Boumezgane**.
 
 🌐 **Démo live :** [https://hajar-bh.github.io/notaire-beaumont/](https://hajar-bh.github.io/notaire-beaumont/)
@@ -300,4 +300,4 @@ Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Auc
 **Hajar Boumezgane**  
 Développeuse web - [GitHub @Hajar-BH](https://github.com/Hajar-BH)
 
-*Projet réalisé dans le cadre d'un test technique pour THE CREATORWEB - novembre 2026*
+*Projet réalisé dans le cadre d'un test technique pour THE ...WEB - novembre 2026*
