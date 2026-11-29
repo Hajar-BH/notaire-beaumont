@@ -298,6 +298,6 @@ Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Auc
 ## Auteure
 
 **Hajar Boumezgane**  
-Développeuse web — [GitHub @Hajar-BH](https://github.com/Hajar-BH)
+Développeuse web - [GitHub @Hajar-BH](https://github.com/Hajar-BH)
 
 *Projet réalisé dans le cadre d'un test technique pour THE CREATORWEB - novembre 2026*
