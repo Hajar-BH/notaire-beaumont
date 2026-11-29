@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable (404) | Beaumont & Associés</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a2744'/><text x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' fill='%23c9a84c'>B</text></svg>">
+  <style>
+    body {
+      background: var(--navy-dark);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .page-404 {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-404::before {
+      content: '404';
+      position: absolute;
+      font-family: var(--ff-serif);
+      font-size: clamp(12rem, 30vw, 22rem);
+      font-weight: 700;
+      color: rgba(201,168,76,0.04);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+
+    .content-404 {
+      position: relative;
+      z-index: 1;
+      max-width: 520px;
+    }
+
+    .num-404 {
+      font-family: var(--ff-serif);
+      font-size: clamp(4rem, 10vw, 7rem);
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    .title-404 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .desc-404 {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+
+    .actions-404 {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .divider-404 {
+      width: 56px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      margin: 1.25rem auto 2rem;
+    }
+
+    .nav-404 {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: var(--navy-dark);
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav-404">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-emblem">B</div>
+        <div class="logo-text">
+          <span class="logo-name">Beaumont &amp; Associés</span>
+          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+        </div>
+      </a>
+    </div>
+  </nav>
+
+  <main class="page-404" role="main">
+    <div class="content-404">
+      <span class="num-404">404</span>
+      <h1 class="title-404">Page introuvable</h1>
+      <div class="divider-404"></div>
+      <p class="desc-404">
+        La page que vous recherchez n'existe pas ou a été déplacée.<br>
+        Retournez à l'accueil pour trouver l'information souhaitée.
+      </p>
+      <div class="actions-404">
+        <a href="index.html" class="btn btn-primary" id="btn-404-accueil">
+          <i class="fa-solid fa-house"></i>
+          Retour à l'accueil
+        </a>
+        <a href="index.html#contact" class="btn btn-outline" id="btn-404-contact">
+          <i class="fa-regular fa-envelope"></i>
+          Nous contacter
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer style="padding:1.5rem 0; border-top:1px solid rgba(255,255,255,0.05); text-align:center;">
+    <p class="footer-copy">&copy; 2026 Étude Notariale Beaumont &amp; Associés</p>
+  </footer>
+
+</body>
+</html>

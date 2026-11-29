@@ -1,0 +1,795 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Étude Notariale Beaumont & Associés – Cabinet notarial à Lyon depuis 1987. Expertise en droit immobilier, droit de la famille, successions, droit des sociétés. Maître Claire Beaumont, Maître Philippe Renard.">
+  <meta name="keywords" content="notaire Lyon, étude notariale, droit immobilier, succession, droit de la famille, acte notarié, Beaumont notaires">
+  <meta property="og:title" content="Étude Notariale Beaumont & Associés – Lyon">
+  <meta property="og:description" content="Cabinet notarial à Lyon depuis 1987 – expertise juridique et humaine au service de vos projets de vie.">
+  <meta property="og:type" content="website">
+  <title>Étude Notariale Beaumont & Associés | Notaires à Lyon</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a2744'/><text x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' fill='%23c9a84c'>B</text></svg>">
+
+  <!-- Données structurées SEO (Schema.org Notary) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Notary",
+    "name": "Étude Notariale Beaumont & Associés",
+    "description": "Cabinet notarial à Lyon depuis 1987. Expertise en droit immobilier, droit de la famille, successions, donations, droit des sociétés et droit international.",
+    "url": "https://beaumont-notaires.fr/",
+    "telephone": "+33478234567",
+    "email": "contact@beaumont-notaires.fr",
+    "foundingDate": "1987",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Rue du Président Édouard Herriot",
+      "addressLocality": "Lyon",
+      "postalCode": "69002",
+      "addressCountry": "FR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "12:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#presentation" class="skip-link">Aller au contenu principal</a>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" aria-label="Navigation principale">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Accueil Beaumont & Associés">
+        <div class="logo-emblem" aria-hidden="true">B</div>
+        <div class="logo-text">
+          <span class="logo-name">Beaumont &amp; Associés</span>
+          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="#presentation" class="nav-link" role="menuitem">Cabinet</a></li>
+        <li role="none"><a href="#services"     class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="#equipe"       class="nav-link" role="menuitem">Équipe</a></li>
+        <li role="none"><a href="#actualites"   class="nav-link" role="menuitem">Actualités</a></li>
+        <li role="none"><a href="tarifs.html"   class="nav-link" role="menuitem">Tarifs</a></li>
+        <li role="none"><a href="#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem" id="nav-contact-btn">Prendre RDV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Présentation du cabinet">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-scale-balanced"></i>
+        Étude notariale à Lyon depuis 1987
+      </div>
+
+      <h1 class="hero-title">
+        L'expertise juridique<br>
+        au service de <em>votre avenir</em>
+      </h1>
+
+      <p class="hero-desc">
+        Depuis plus de 39 ans, l'étude Beaumont &amp; Associés accompagne particuliers et professionnels avec rigueur, discrétion et engagement, dans tous leurs projets de vie.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary" id="hero-rdv-btn">
+          <i class="fa-regular fa-calendar"></i>
+          Prendre rendez-vous
+        </a>
+        <a href="#services" class="btn btn-outline" id="hero-services-btn">
+          <i class="fa-solid fa-arrow-down"></i>
+          Nos domaines d'expertise
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Chiffres clés">
+      <div class="hero-stat">
+        <div class="hero-stat-num">+39</div>
+        <div class="hero-stat-label">Ans d'expérience</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">12 000</div>
+        <div class="hero-stat-label">Clients accompagnés</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">3</div>
+        <div class="hero-stat-label">Notaires associés</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">98%</div>
+        <div class="hero-stat-label">Satisfaction client</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" onclick="document.getElementById('presentation').scrollIntoView({behavior:'smooth'})" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Défiler</span>
+    </div>
+  </section>
+
+  <!-- PRÉSENTATION -->
+  <section id="presentation">
+    <div class="container">
+      <div class="presentation-grid">
+
+        <div class="presentation-image-wrapper reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+            alt="Intérieur de l'étude notariale Beaumont & Associés à Lyon"
+            class="presentation-img-main"
+            loading="lazy"
+          >
+          <img
+            src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80"
+            alt="Signature d'un acte notarié"
+            class="presentation-img-accent"
+            loading="lazy"
+          >
+          <div class="presentation-badge">
+            <div class="badge-num">1987</div>
+            <div class="badge-text">Année de<br>fondation</div>
+          </div>
+        </div>
+
+        <div class="presentation-content reveal-right">
+          <span class="section-label">Notre cabinet</span>
+          <h2 class="section-title">Une étude familiale<br>à dimension humaine</h2>
+          <div class="gold-divider"></div>
+
+          <p style="margin-bottom:1.25rem; font-size:0.95rem; line-height:1.85;">
+            Fondée en 1987 par Maître Henri Beaumont, l'étude a su évoluer au fil des décennies pour répondre aux enjeux juridiques contemporains, tout en préservant les valeurs qui font sa réputation&nbsp;: proximité, écoute et excellence.
+          </p>
+          <p style="font-size:0.9rem; color:var(--gray-light); line-height:1.85; margin-bottom:2rem;">
+            Installée en plein cœur du 2e arrondissement de Lyon, à deux pas du Palais de Justice, notre équipe de trois notaires et six collaborateurs accueille chaque client avec toute l'attention qu'il mérite. Qu'il s'agisse de l'achat de votre premier logement, d'une succession complexe ou de la création de votre société, nous sommes à vos côtés à chaque étape.
+          </p>
+
+          <div class="presentation-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <div class="feature-label">Expertise reconnue</div>
+                <div class="feature-desc">Membre du Conseil régional</div>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <div class="feature-label">Réactivité</div>
+                <div class="feature-desc">Réponse sous 24h</div>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+              <div>
+                <div class="feature-label">Confidentialité</div>
+                <div class="feature-desc">Secret professionnel absolu</div>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-globe"></i></div>
+              <div>
+                <div class="feature-label">International</div>
+                <div class="feature-desc">Dossiers transfrontaliers</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-navy" style="margin-top:2rem;" id="pres-contact-btn">
+            <i class="fa-regular fa-envelope"></i>
+            Nous contacter
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header">
+        <span class="section-label">Nos domaines d'expertise</span>
+        <h2 class="section-title">Ce que nous faisons<br>pour vous</h2>
+        <div class="gold-divider center"></div>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Notre étude couvre l'ensemble du droit notarial pour répondre à toutes vos situations, des plus simples aux plus complexes.
+        </p>
+      </div>
+
+      <div class="services-grid stagger" id="services-grid">
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+          <h3 class="service-name">Droit Immobilier</h3>
+          <p class="service-desc">
+            Acquisition, vente, financement — nous sécurisons chaque transaction immobilière de la promesse à l'acte authentique. Expertise en VEFA, copropriété et bail commercial.
+          </p>
+          <a href="services/droit-immobilier.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-heart"></i></div>
+          <h3 class="service-name">Droit de la Famille</h3>
+          <p class="service-desc">
+            Mariage, PACS, divorce par consentement mutuel, adoption. Nous accompagnons les familles dans les moments importants de leur vie avec toute la sensibilité requise.
+          </p>
+          <a href="services/droit-famille.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-scroll"></i></div>
+          <h3 class="service-name">Successions &amp; Héritages</h3>
+          <p class="service-desc">
+            Règlement de succession, déclaration de succession, liquidation de communauté. Nous facilitons les transmissions patrimoniales complexes avec précision et empathie.
+          </p>
+          <a href="services/successions.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3 class="service-name">Donations &amp; Testament</h3>
+          <p class="service-desc">
+            Anticipez la transmission de votre patrimoine grâce à des stratégies juridiques optimisées : donation simple, donation-partage, assurance-vie, SCI familiale.
+          </p>
+          <a href="services/donations-testament.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3 class="service-name">Droit des Sociétés</h3>
+          <p class="service-desc">
+            Constitution, cession, fusion-acquisition d'entreprises. Nous vous assistons dans la structuration juridique de vos projets professionnels et entrepreneuriaux.
+          </p>
+          <a href="services/droit-societes.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-earth-europe"></i></div>
+          <h3 class="service-name">Droit International</h3>
+          <p class="service-desc">
+            Successions transfrontalières, biens à l'étranger, contrats internationaux. Nous maîtrisons les aspects juridiques multi-juridictionnels pour les familles expatriées.
+          </p>
+          <a href="services/droit-international.html" class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉQUIPE -->
+  <section id="equipe">
+    <div class="container">
+      <div class="equipe-header reveal">
+        <span class="section-label">Notre équipe</span>
+        <h2 class="section-title">Des notaires à votre écoute</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">
+          Chacun de nos notaires apporte une expertise spécialisée, garantissant une prise en charge personnalisée et de qualité pour chaque dossier.
+        </p>
+      </div>
+
+      <div class="equipe-grid">
+
+        <article class="notaire-card reveal" style="transition-delay: 0.1s">
+          <div class="notaire-photo-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+              alt="Portrait de Maître Claire Beaumont, notaire associée"
+              class="notaire-photo"
+              loading="lazy"
+            >
+            <div class="notaire-overlay"></div>
+            <div class="notaire-socials">
+              <a href="#contact" class="social-btn js-rdv-notaire" data-notaire="beaumont" data-sujet="immobilier" aria-label="Prendre RDV avec Maître Beaumont" title="Prendre RDV avec Maître Beaumont"><i class="fa-regular fa-calendar"></i></a>
+              <a href="mailto:c.beaumont@beaumont-notaires.fr" class="social-btn" aria-label="Email de Maître Beaumont" title="Envoyer un email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="notaire-info">
+            <div class="notaire-title">Notaire Associée</div>
+            <h3 class="notaire-name">Maître Claire Beaumont</h3>
+            <p class="notaire-role">Associée fondatrice — En exercice depuis 1992</p>
+            <div class="notaire-specialties">
+              <span class="specialty-tag">Droit immobilier</span>
+              <span class="specialty-tag">Famille</span>
+              <span class="specialty-tag">International</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="notaire-card reveal" style="transition-delay: 0.2s">
+          <div class="notaire-photo-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80"
+              alt="Portrait de Maître Philippe Renard, notaire associé"
+              class="notaire-photo"
+              loading="lazy"
+            >
+            <div class="notaire-overlay"></div>
+            <div class="notaire-socials">
+              <a href="#contact" class="social-btn js-rdv-notaire" data-notaire="renard" data-sujet="succession" aria-label="Prendre RDV avec Maître Renard" title="Prendre RDV avec Maître Renard"><i class="fa-regular fa-calendar"></i></a>
+              <a href="mailto:p.renard@beaumont-notaires.fr" class="social-btn" aria-label="Email de Maître Renard" title="Envoyer un email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="notaire-info">
+            <div class="notaire-title">Notaire Associé</div>
+            <h3 class="notaire-name">Maître Philippe Renard</h3>
+            <p class="notaire-role">Associé — En exercice depuis 2003</p>
+            <div class="notaire-specialties">
+              <span class="specialty-tag">Successions</span>
+              <span class="specialty-tag">Droit des sociétés</span>
+              <span class="specialty-tag">Patrimoine</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="notaire-card reveal" style="transition-delay: 0.3s">
+          <div class="notaire-photo-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=600&q=80"
+              alt="Portrait de Maître Sophie Guillard, notaire collaboratrice"
+              class="notaire-photo"
+              loading="lazy"
+            >
+            <div class="notaire-overlay"></div>
+            <div class="notaire-socials">
+              <a href="#contact" class="social-btn js-rdv-notaire" data-notaire="guillard" data-sujet="famille" aria-label="Prendre RDV avec Maître Guillard" title="Prendre RDV avec Maître Guillard"><i class="fa-regular fa-calendar"></i></a>
+              <a href="mailto:s.guillard@beaumont-notaires.fr" class="social-btn" aria-label="Email de Maître Guillard" title="Envoyer un email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="notaire-info">
+            <div class="notaire-title">Notaire Collaboratrice</div>
+            <h3 class="notaire-name">Maître Sophie Guillard</h3>
+            <p class="notaire-role">Collaboratrice — En exercice depuis 2016</p>
+            <div class="notaire-specialties">
+              <span class="specialty-tag">Famille</span>
+              <span class="specialty-tag">Donations</span>
+              <span class="specialty-tag">Testaments</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHIFFRES CLÉS -->
+  <section id="chiffres" aria-label="Nos chiffres clés">
+    <div class="container">
+      <div class="chiffres-grid">
+        <div class="chiffre-item reveal">
+          <div class="chiffre-icon"><i class="fa-solid fa-calendar-days"></i></div>
+          <span class="chiffre-num" data-target="39" data-suffix="+">0</span>
+          <div class="chiffre-label">Années d'exercice<br>à Lyon</div>
+        </div>
+        <div class="chiffre-item reveal" style="transition-delay:0.15s">
+          <div class="chiffre-icon"><i class="fa-solid fa-users"></i></div>
+          <span class="chiffre-num" data-target="12000" data-suffix="">0</span>
+          <div class="chiffre-label">Clients ayant fait<br>confiance à notre étude</div>
+        </div>
+        <div class="chiffre-item reveal" style="transition-delay:0.3s">
+          <div class="chiffre-icon"><i class="fa-solid fa-file-contract"></i></div>
+          <span class="chiffre-num" data-target="850" data-suffix="">0</span>
+          <div class="chiffre-label">Actes authentiques<br>établis chaque année</div>
+        </div>
+        <div class="chiffre-item reveal" style="transition-delay:0.45s">
+          <div class="chiffre-icon"><i class="fa-solid fa-star"></i></div>
+          <span class="chiffre-num" data-target="98" data-suffix="%">0</span>
+          <div class="chiffre-label">Taux de satisfaction<br>de nos clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALEURS -->
+  <section id="valeurs">
+    <div class="container">
+      <div class="valeurs-wrapper">
+        <div class="valeurs-img reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=800&q=80"
+            alt="Réunion de conseil à l'étude notariale"
+            loading="lazy"
+          >
+          <div class="valeurs-quote">
+            Le notaire est le gardien de vos engagements les plus importants.
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <span class="section-label">Nos engagements</span>
+          <h2 class="section-title">Ce qui nous distingue</h2>
+          <div class="gold-divider"></div>
+
+          <div class="valeur-items">
+            <div class="valeur-item">
+              <div class="valeur-num">01</div>
+              <div>
+                <div class="valeur-name">Écoute et personnalisation</div>
+                <div class="valeur-desc">Chaque situation est unique. Nous prenons le temps de comprendre vos besoins pour vous proposer les solutions les plus adaptées.</div>
+              </div>
+            </div>
+            <div class="valeur-item">
+              <div class="valeur-num">02</div>
+              <div>
+                <div class="valeur-name">Excellence juridique</div>
+                <div class="valeur-desc">Nos notaires se forment continuellement aux évolutions législatives et jurisprudentielles pour vous offrir un conseil toujours à jour.</div>
+              </div>
+            </div>
+            <div class="valeur-item">
+              <div class="valeur-num">03</div>
+              <div>
+                <div class="valeur-name">Transparence et confidentialité</div>
+                <div class="valeur-desc">Nous vous informons clairement sur les honoraires, les délais et les procédures. Vos données sont traitées avec une totale discrétion.</div>
+              </div>
+            </div>
+            <div class="valeur-item">
+              <div class="valeur-num">04</div>
+              <div>
+                <div class="valeur-name">Disponibilité digitale</div>
+                <div class="valeur-desc">Suivi de dossier en ligne, signature électronique, visio-conférence : nous combinons tradition notariale et modernité technologique.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTUALITÉS -->
+  <section id="actualites">
+    <div class="container">
+      <div class="actualites-header">
+        <div>
+          <span class="section-label">Notre veille juridique</span>
+          <h2 class="section-title" style="margin-bottom:0">Actualités &amp; Conseils</h2>
+        </div>
+        <a href="actualites/index.html" class="btn btn-navy" id="all-actu-btn">
+          Toutes les actualités <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="actu-grid">
+
+        <article class="actu-card actu-card--featured reveal">
+          <div class="actu-img">
+            <img
+              src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=800&q=80"
+              alt="Clés d'une maison posées sur un document notarié"
+              loading="lazy"
+            >
+          </div>
+          <div class="actu-body">
+            <div class="actu-cat">Droit immobilier</div>
+            <h3 class="actu-title">Loi de finances 2026 : ce qui change pour l'achat immobilier et les droits de mutation</h3>
+            <p class="actu-excerpt">La loi de finances 2026 introduit plusieurs modifications significatives en matière de fiscalité immobilière. Évolution des droits de mutation selon les départements, dispositifs pour les primo-accédants... voici ce que vous devez savoir avant votre prochain achat.</p>
+            <div class="actu-meta">
+              <i class="fa-regular fa-calendar"></i>
+              <span>14 octobre 2026</span>
+              &bull;
+              <span>5 min de lecture</span>
+            </div>
+            <a href="actualites/loi-finances-2025-immobilier.html" class="service-link" style="margin-top:1rem; display:inline-flex">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="actu-card reveal" style="transition-delay:0.15s">
+          <div class="actu-img">
+            <img
+              src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?w=600&q=80"
+              alt="Famille discutant d'un dossier de succession"
+              loading="lazy"
+            >
+          </div>
+          <div class="actu-body">
+            <div class="actu-cat">Successions</div>
+            <h3 class="actu-title">Anticiper sa succession : les outils juridiques à connaître en 2026</h3>
+            <p class="actu-excerpt">Donation-partage, assurance-vie, SCI... découvrez comment optimiser la transmission de votre patrimoine à vos proches.</p>
+            <div class="actu-meta">
+              <i class="fa-regular fa-calendar"></i>
+              <span>3 septembre 2026</span>
+            </div>
+            <a href="actualites/anticiper-sa-succession.html" class="service-link" style="margin-top:1rem; display:inline-flex">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="actu-card reveal" style="transition-delay:0.3s">
+          <div class="actu-img">
+            <img
+              src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=600&q=80"
+              alt="Couple signant un contrat de mariage"
+              loading="lazy"
+            >
+          </div>
+          <div class="actu-body">
+            <div class="actu-cat">Droit de la famille</div>
+            <h3 class="actu-title">PACS ou mariage : quelles différences juridiques et fiscales en 2026 ?</h3>
+            <p class="actu-excerpt">Régimes matrimoniaux, impôts, succession, protection du conjoint... un comparatif complet pour faire le bon choix.</p>
+            <div class="actu-meta">
+              <i class="fa-regular fa-calendar"></i>
+              <span>18 août 2026</span>
+            </div>
+            <a href="actualites/pacs-ou-mariage.html" class="service-link" style="margin-top:1rem; display:inline-flex">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-label="Nous contacter">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info reveal-left">
+          <span class="section-label" style="color:var(--gold)">Nous contacter</span>
+          <h2 class="section-title">Parlons de<br>votre projet</h2>
+          <div class="gold-divider"></div>
+          <p class="section-subtitle">
+            Notre équipe est à votre disposition pour répondre à toutes vos questions et vous orienter vers le service adapté à votre situation.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-label">Adresse</div>
+                <div class="contact-value">12 Rue du Président Édouard Herriot<br>69002 Lyon — 2e arrondissement</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-label">Téléphone</div>
+                <div class="contact-value">
+                  <a href="tel:+33478234567" style="color:inherit">04 78 23 45 67</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">
+                  <a href="mailto:contact@beaumont-notaires.fr" style="color:inherit">contact@beaumont-notaires.fr</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-hours">
+            <div class="hours-title">Horaires d'ouverture</div>
+            <div class="hours-row"><span>Lundi – Vendredi</span><span>09h00 – 18h00</span></div>
+            <div class="hours-row"><span>Samedi</span><span>09h00 – 12h00</span></div>
+            <div class="hours-row"><span>Dimanche</span><span>Fermé</span></div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3 class="form-title">Demande de rendez-vous</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Jean" required autocomplete="given-name" aria-describedby="error-prenom">
+                <span class="field-error" id="error-prenom" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" placeholder="Dupont" required autocomplete="family-name" aria-describedby="error-nom">
+                <span class="field-error" id="error-nom" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="jean.dupont@email.fr" required autocomplete="email" aria-describedby="error-email">
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" placeholder="06 00 00 00 00" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sujet">Domaine concerné *</label>
+              <select id="sujet" name="sujet" required aria-describedby="error-sujet">
+                <option value="" disabled selected>Sélectionnez un domaine</option>
+                <option value="immobilier">Droit immobilier</option>
+                <option value="famille">Droit de la famille</option>
+                <option value="succession">Succession / Héritage</option>
+                <option value="donation">Donation / Testament</option>
+                <option value="societes">Droit des sociétés</option>
+                <option value="international">Droit international</option>
+                <option value="autre">Autre</option>
+              </select>
+              <span class="field-error" id="error-sujet" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="notaire">Notaire souhaité</label>
+                <select id="notaire" name="notaire">
+                  <option value="indifferent" selected>Indifférent (selon disponibilité)</option>
+                  <option value="beaumont">Maître Claire Beaumont</option>
+                  <option value="renard">Maître Philippe Renard</option>
+                  <option value="guillard">Maître Sophie Guillard</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="modalite">Modalité souhaitée</label>
+                <select id="modalite" name="modalite">
+                  <option value="etude-matin" selected>À l'étude — Matin (9h–12h)</option>
+                  <option value="etude-aprem">À l'étude — Après-midi (14h–18h)</option>
+                  <option value="visio">Visio-conférence</option>
+                  <option value="tel">Échange téléphonique</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Votre message</label>
+              <textarea id="message" name="message" placeholder="Décrivez brièvement votre situation ou votre demande..."></textarea>
+            </div>
+
+            <div class="form-rgpd">
+              <label class="rgpd-label" for="rgpd">
+                <input type="checkbox" id="rgpd" name="rgpd" required aria-describedby="error-rgpd">
+                <span>J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="mentions-legales.html#confidentialite">politique de confidentialité</a>. *</span>
+              </label>
+              <span class="field-error" id="error-rgpd" role="alert"></span>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary" id="form-submit-btn">
+                <i class="fa-regular fa-paper-plane"></i>
+                Envoyer ma demande
+              </button>
+            </div>
+
+            <div class="form-success" id="form-success">
+              <i class="fa-solid fa-circle-check" style="color:var(--gold)"></i>
+              <span id="form-success-text">Votre demande a bien été reçue.<br>Nous vous recontacterons dans les 24h.</span>
+              <div style="margin-top:1.25rem">
+                <button type="button" class="btn btn-outline" id="form-reset-btn" style="font-size:0.8rem; padding:0.55rem 1.25rem;">Nouvelle demande</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="contact-map" aria-label="Localisation du cabinet à Lyon">
+      <iframe
+        class="map-iframe"
+        title="Plan d'accès — Étude Notariale Beaumont & Associés, Lyon 2e"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=4.8280%2C45.7595%2C4.8405%2C45.7675&amp;layer=mapnik&amp;marker=45.7634%2C4.8342"
+        loading="lazy"
+      ></iframe>
+      <div class="map-pin" style="pointer-events:none;">
+        <div class="map-label">Beaumont &amp; Associés — 12 Rue du Pdt É. Herriot, Lyon 2e</div>
+        <div class="map-pin-line"></div>
+        <div class="map-pin-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:1rem">
+            <div class="logo-emblem">B</div>
+            <div class="logo-text">
+              <span class="logo-name">Beaumont &amp; Associés</span>
+              <span class="logo-subtitle">Notaires Associés — Lyon</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Étude notariale familiale au cœur de Lyon depuis 1987. Expertise, discrétion et engagement au service de vos projets de vie les plus importants.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener" class="footer-social" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="services/droit-immobilier.html">Droit immobilier</a></li>
+            <li><a href="services/droit-famille.html">Droit de la famille</a></li>
+            <li><a href="services/successions.html">Successions</a></li>
+            <li><a href="services/donations-testament.html">Donations &amp; Testament</a></li>
+            <li><a href="services/droit-societes.html">Droit des sociétés</a></li>
+            <li><a href="services/droit-international.html">Droit international</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Cabinet</div>
+          <ul class="footer-links">
+            <li><a href="#presentation">Notre histoire</a></li>
+            <li><a href="#equipe">L'équipe</a></li>
+            <li><a href="#valeurs">Nos valeurs</a></li>
+            <li><a href="actualites/index.html">Actualités</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; honoraires</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Contact</div>
+          <ul class="footer-links">
+            <li style="color:rgba(255,255,255,0.4); font-size:0.82rem; margin-bottom:0.4rem">12 Rue du Président Édouard Herriot<br>69002 Lyon</li>
+            <li><a href="tel:+33478234567">04 78 23 45 67</a></li>
+            <li><a href="mailto:contact@beaumont-notaires.fr">contact@beaumont-notaires.fr</a></li>
+            <li style="margin-top:1rem"><a href="#contact" class="btn btn-primary" style="font-size:0.78rem; padding:0.6rem 1.2rem" id="footer-rdv-btn">Prendre RDV</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Étude Notariale Beaumont &amp; Associés. Tous droits réservés.</p>
+        <div class="footer-legal">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a>
+          <a href="tarifs.html">Tarifs &amp; honoraires</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scrollTop" aria-label="Retour en haut de page">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Cookie banner -->
+  <div id="cookie-banner" role="alertdialog" aria-label="Consentement aux cookies">
+    <p class="cookie-text">
+      Nous utilisons des cookies pour améliorer votre expérience sur notre site.
+      <a href="mentions-legales.html#confidentialite">En savoir plus</a>
+    </p>
+    <div class="cookie-actions">
+      <button class="btn btn-outline" id="cookie-refuse" style="border-color:rgba(255,255,255,0.3); color:rgba(255,255,255,0.6)">Refuser</button>
+      <button class="btn btn-primary" id="cookie-accept">Accepter</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

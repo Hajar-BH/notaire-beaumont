@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actualités &amp; Conseils | Beaumont &amp; Associés</title>
+  <meta name="description" content="Actualités juridiques et conseils notariaux de l'étude Beaumont & Associés à Lyon.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a2744'/><text x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' fill='%23c9a84c'>B</text></svg>">
+  <style>
+    .article-grid {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .article-card {
+      border: 1px solid var(--cream-dark);
+      border-radius: 12px;
+      padding: 2rem;
+      background: #fff;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .article-card h2 { font-size: 1.25rem; margin: .75rem 0; }
+    .article-card p { color: var(--gray-light); font-size: .9rem; line-height: 1.7; }
+    .article-date { font-size: 0.78rem; color: var(--gray-light); margin-top: 1rem; }
+    .actu-filters {
+      max-width: 1100px;
+      margin: 50px auto 0;
+      padding: 0 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .filter-btn {
+      padding: 0.55rem 1.2rem;
+      border-radius: 50px;
+      border: 1px solid var(--cream-dark);
+      background: var(--white);
+      color: var(--navy);
+      font-family: var(--ff-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+    .article-grid { padding-top: 2rem; }
+    @media (max-width: 768px) {
+      .article-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="scrolled" aria-label="Navigation principale">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo" aria-label="Accueil Beaumont & Associés">
+        <div class="logo-emblem" aria-hidden="true">B</div>
+        <div class="logo-text">
+          <span class="logo-name">Beaumont &amp; Associés</span>
+          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html#presentation" class="nav-link" role="menuitem">Cabinet</a></li>
+        <li role="none"><a href="../index.html#services"     class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="../index.html#equipe"       class="nav-link" role="menuitem">Équipe</a></li>
+        <li role="none"><a href="index.html"                 class="nav-link active" role="menuitem">Actualités</a></li>
+        <li role="none"><a href="../tarifs.html"             class="nav-link" role="menuitem">Tarifs</a></li>
+        <li role="none"><a href="../index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem">Prendre RDV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="inner-hero">
+    <div class="container">
+      <span class="section-label">Notre veille juridique</span>
+      <h1>Actualités &amp; conseils</h1>
+      <p>Décryptages fiscaux, patrimoniaux et familiaux rédigés par les notaires de l'étude.</p>
+    </div>
+  </header>
+
+  <div class="actu-filters" role="group" aria-label="Filtrer par catégorie">
+    <button type="button" class="filter-btn active" data-cat="all">Toutes les actualités</button>
+    <button type="button" class="filter-btn" data-cat="immobilier">Droit immobilier</button>
+    <button type="button" class="filter-btn" data-cat="successions">Successions</button>
+    <button type="button" class="filter-btn" data-cat="famille">Droit de la famille</button>
+  </div>
+
+  <main class="article-grid">
+    <article class="article-card" data-cat="immobilier">
+      <div>
+        <span class="section-label">Droit immobilier</span>
+        <h2>Loi de finances 2026 : achats immobiliers et droits de mutation</h2>
+        <p>Les évolutions fiscales à prendre en compte avant une acquisition immobilière dans le neuf ou l'ancien.</p>
+        <div class="article-date"><i class="fa-regular fa-calendar"></i> 14 octobre 2026</div>
+      </div>
+      <a href="loi-finances-2025-immobilier.html" class="service-link" style="display:inline-flex; margin-top:1.5rem">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+
+    <article class="article-card" data-cat="successions">
+      <div>
+        <span class="section-label">Successions</span>
+        <h2>Anticiper sa succession en 2026</h2>
+        <p>Donation-partage, assurance-vie, testament et SCI : quelles solutions envisager pour protéger vos proches ?</p>
+        <div class="article-date"><i class="fa-regular fa-calendar"></i> 3 septembre 2026</div>
+      </div>
+      <a href="anticiper-sa-succession.html" class="service-link" style="display:inline-flex; margin-top:1.5rem">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+
+    <article class="article-card" data-cat="famille">
+      <div>
+        <span class="section-label">Droit de la famille</span>
+        <h2>PACS ou mariage : quelles différences ?</h2>
+        <p>Régimes matrimoniaux, fiscalité et protection du conjoint : comparer les effets des deux engagements.</p>
+        <div class="article-date"><i class="fa-regular fa-calendar"></i> 18 août 2026</div>
+      </div>
+      <a href="pacs-ou-mariage.html" class="service-link" style="display:inline-flex; margin-top:1.5rem">Lire l'article <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:1rem">
+            <div class="logo-emblem">B</div>
+            <div class="logo-text">
+              <span class="logo-name">Beaumont &amp; Associés</span>
+              <span class="logo-subtitle">Notaires Associés — Lyon</span>
+            </div>
+          </div>
+          <p class="footer-desc">Étude notariale familiale au cœur de Lyon depuis 1987. Expertise, discrétion et engagement au service de vos projets de vie les plus importants.</p>
+        </div>
+        <div>
+          <div class="footer-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="../services/droit-immobilier.html">Droit immobilier</a></li>
+            <li><a href="../services/droit-famille.html">Droit de la famille</a></li>
+            <li><a href="../services/successions.html">Successions</a></li>
+            <li><a href="../services/donations-testament.html">Donations &amp; Testament</a></li>
+            <li><a href="../services/droit-societes.html">Droit des sociétés</a></li>
+            <li><a href="../services/droit-international.html">Droit international</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Cabinet</div>
+          <ul class="footer-links">
+            <li><a href="../index.html#presentation">Notre histoire</a></li>
+            <li><a href="../index.html#equipe">L'équipe</a></li>
+            <li><a href="../index.html#valeurs">Nos valeurs</a></li>
+            <li><a href="index.html">Actualités</a></li>
+            <li><a href="../tarifs.html">Tarifs &amp; honoraires</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Contact</div>
+          <ul class="footer-links">
+            <li style="color:rgba(255,255,255,0.4); font-size:0.82rem; margin-bottom:0.4rem">12 Rue du Président Édouard Herriot<br>69002 Lyon</li>
+            <li><a href="tel:+33478234567">04 78 23 45 67</a></li>
+            <li><a href="mailto:contact@beaumont-notaires.fr">contact@beaumont-notaires.fr</a></li>
+            <li style="margin-top:1rem"><a href="../index.html#contact" class="btn btn-primary" style="font-size:0.78rem; padding:0.6rem 1.2rem">Prendre RDV</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Étude Notariale Beaumont &amp; Associés. Tous droits réservés.</p>
+        <div class="footer-legal">
+          <a href="../mentions-legales.html">Mentions légales</a>
+          <a href="../mentions-legales.html#confidentialite">Politique de confidentialité</a>
+          <a href="../tarifs.html">Tarifs &amp; honoraires</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.article-card');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cat = btn.dataset.cat;
+          buttons.forEach(b => b.classList.toggle('active', b === btn));
+          cards.forEach(card => {
+            card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

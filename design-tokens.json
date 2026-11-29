@@ -1,0 +1,26 @@
+{
+  "global": {
+    "colors": {
+      "navy": { "value": "#1a2744", "type": "color" },
+      "navy-dark": { "value": "#111c35", "type": "color" },
+      "navy-mid": { "value": "#243358", "type": "color" },
+      "gold": { "value": "#c9a84c", "type": "color" },
+      "gold-light": { "value": "#e0c47a", "type": "color" },
+      "gold-dark": { "value": "#a8882d", "type": "color" },
+      "cream": { "value": "#f8f5ef", "type": "color" },
+      "cream-dark": { "value": "#ede8de", "type": "color" },
+      "white": { "value": "#ffffff", "type": "color" },
+      "gray-text": { "value": "#4a4a5a", "type": "color" },
+      "gray-light": { "value": "#8a8a9a", "type": "color" }
+    },
+    "typography": {
+      "font-serif": { "value": "Playfair Display", "type": "fontFamilies" },
+      "font-sans": { "value": "Inter", "type": "fontFamilies" }
+    },
+    "borderRadius": {
+      "sm": { "value": "4px", "type": "borderRadius" },
+      "md": { "value": "8px", "type": "borderRadius" },
+      "lg": { "value": "16px", "type": "borderRadius" }
+    }
+  }
+}
