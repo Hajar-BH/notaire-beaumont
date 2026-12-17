@@ -2072,15 +2072,15 @@ footer .btn-primary:hover {
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background: rgba(10, 18, 36, 0.78);
-  backdrop-filter: blur(6px);
+  background: rgba(20, 30, 41, 0.58);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
+  padding: 1.25rem;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.25s ease, visibility 0.25s ease;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
 }
 
 .est-modal-backdrop.open {
@@ -2089,19 +2089,20 @@ footer .btn-primary:hover {
 }
 
 .est-modal {
-  background: var(--navy-dark);
-  color: var(--white);
-  border: 1px solid rgba(201,168,76,0.3);
+  background: var(--white);
+  color: var(--gray-text);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-lg);
+  box-shadow: 0 24px 60px rgba(20, 30, 41, 0.22);
   width: 100%;
-  max-width: 620px;
+  max-width: 640px;
   max-height: 92vh;
   overflow-y: auto;
-  padding: 2.25rem;
+  padding: 1.85rem 2.15rem 2rem;
   position: relative;
-  transform: translateY(16px) scale(0.98);
-  transition: transform 0.25s ease;
+  transform: translateY(12px) scale(0.98);
+  transition: transform 0.22s ease;
 }
 
 .est-modal-backdrop.open .est-modal {
@@ -2110,15 +2111,15 @@ footer .btn-primary:hover {
 
 .est-modal-close {
   position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid rgba(255,255,255,0.16);
-  background: rgba(255,255,255,0.05);
-  color: rgba(255,255,255,0.8);
-  font-size: 1rem;
+  top: 1.15rem;
+  right: 1.15rem;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--cream);
+  color: var(--navy);
+  font-size: 0.95rem;
   cursor: pointer;
   display: grid;
   place-items: center;
@@ -2126,62 +2127,60 @@ footer .btn-primary:hover {
 }
 
 .est-modal-close:hover {
-  background: var(--gold);
-  color: var(--navy-dark);
-  border-color: var(--gold);
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
 }
 
 .est-modal h2 {
-  color: var(--white);
-  font-size: 1.5rem;
-  margin: 0 2.5rem 0.5rem 0;
+  color: var(--navy);
+  font-size: 1.48rem;
+  margin: 0 2.5rem 0.35rem 0;
 }
 
 .est-modal-sub {
-  color: rgba(255,255,255,0.72);
+  color: var(--gray-light);
   font-size: 0.9rem;
-  line-height: 1.6;
-  margin-bottom: 1.25rem;
+  line-height: 1.55;
+  margin-bottom: 1.1rem;
 }
 
 .est-recap {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1.25rem;
-  background: rgba(201,168,76,0.1);
-  border: 1px solid rgba(201,168,76,0.28);
-  border-radius: var(--radius-md);
-  padding: 0.85rem 1.1rem;
-  margin-bottom: 1.5rem;
-  font-size: 0.84rem;
-  color: var(--gold);
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.2rem;
+  font-size: 0.85rem;
+  color: var(--gray-text);
 }
 
-.est-recap strong { color: var(--white); font-weight: 600; }
-
-.est-modal .form-group label {
-  color: rgba(255,255,255,0.82);
+.est-recap strong {
+  color: var(--navy);
+  font-weight: 700;
 }
 
-.est-modal .form-group input,
-.est-modal .form-group select,
+.est-modal .form-group {
+  margin-bottom: 0.85rem;
+}
+
 .est-modal .form-group textarea {
-  border: 1px solid rgba(255,255,255,0.2);
-  background: rgba(255,255,255,0.06);
-  color: var(--white);
+  min-height: 74px;
 }
 
-.est-modal .form-group select option {
-  background: var(--navy-dark);
-  color: var(--white);
+.est-modal .form-rgpd {
+  margin: 0.35rem 0 1.15rem;
 }
 
-.est-modal .rgpd-label {
-  color: rgba(255,255,255,0.78);
-}
-
-.est-modal .rgpd-label a {
-  color: var(--gold);
+.est-modal .form-submit {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.25rem;
 }
 
 .est-success {
@@ -2192,19 +2191,19 @@ footer .btn-primary:hover {
 
 .est-success i {
   font-size: 2.5rem;
-  color: var(--gold);
+  color: #166534;
   margin-bottom: 1rem;
   display: block;
 }
 
 .est-success h3 {
-  color: var(--white);
+  color: var(--navy);
   font-size: 1.35rem;
   margin-bottom: 0.6rem;
 }
 
 .est-success p {
-  color: rgba(255,255,255,0.75);
+  color: var(--gray-text);
   font-size: 0.92rem;
   line-height: 1.65;
   margin-bottom: 1.5rem;
