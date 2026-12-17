@@ -9,15 +9,16 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a2744'/><text x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' fill='%23c9a84c'>B</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%231d2b3a'/><rect x='4' y='4' width='32' height='32' fill='none' stroke='%238c7248' stroke-width='1.5'/><text x='20' y='25' text-anchor='middle' font-size='14' font-family='Georgia,serif' fill='%23ffffff'>B</text></svg>">
   <style>
     .mentions-hero {
-      background: linear-gradient(135deg, var(--navy-dark), var(--navy));
-      padding: 160px 0 80px;
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      padding: 52px 0 44px;
       text-align: center;
     }
-    .mentions-hero h1 { color: var(--white); font-size: clamp(2rem, 4vw, 3rem); }
-    .mentions-hero .section-label { color: var(--gold); }
+    .mentions-hero h1 { color: var(--navy); font-size: clamp(2rem, 3.8vw, 2.75rem); }
+    .mentions-hero .section-label { color: var(--gold-dark); }
     .mentions-body {
       max-width: 800px;
       margin: 0 auto;
@@ -52,13 +53,19 @@
 <body>
 
   <!-- NAVBAR -->
-  <nav id="navbar" class="scrolled" aria-label="Navigation principale">
+  <nav id="navbar" aria-label="Navigation principale">
     <div class="nav-container">
       <a href="index.html" class="nav-logo" aria-label="Retour à l'accueil">
-        <div class="logo-emblem" aria-hidden="true">B</div>
+        <div class="logo-emblem" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="37" height="37" stroke="#1d2b3a" stroke-width="1.5"/>
+            <rect x="4.5" y="4.5" width="31" height="31" stroke="#8c7248" stroke-width="0.9"/>
+            <text x="20" y="25" text-anchor="middle" font-family="Spectral, Georgia, serif" font-size="13.5" font-weight="600" fill="#1d2b3a">B&amp;A</text>
+          </svg>
+        </div>
         <div class="logo-text">
           <span class="logo-name">Beaumont &amp; Associés</span>
-          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+          <span class="logo-subtitle">Office notarial à Lyon 2e</span>
         </div>
       </a>
 
@@ -67,12 +74,14 @@
       </button>
 
       <ul class="nav-menu" id="nav-menu" role="menubar">
-        <li role="none"><a href="index.html#presentation" class="nav-link" role="menuitem">Cabinet</a></li>
-        <li role="none"><a href="index.html#services"     class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="index.html#presentation" class="nav-link" role="menuitem">L'étude</a></li>
+        <li role="none"><a href="index.html#services"     class="nav-link" role="menuitem">Compétences</a></li>
         <li role="none"><a href="index.html#equipe"       class="nav-link" role="menuitem">Équipe</a></li>
         <li role="none"><a href="actualites/index.html"   class="nav-link" role="menuitem">Actualités</a></li>
         <li role="none"><a href="tarifs.html"             class="nav-link" role="menuitem">Tarifs</a></li>
-        <li role="none"><a href="index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem">Prendre RDV</a></li>
+        <li role="none"><a href="index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem" id="nav-contact-btn">Prendre rendez-vous</a></li>
+      
+        <li class="language-switch" role="none" aria-label="Langue du site"><a href="mentions-legales.html" lang="fr" aria-current="page">FR</a><a href="en/mentions-legales.html" lang="en">EN</a></li>
       </ul>
     </div>
   </nav>
@@ -103,11 +112,11 @@
         <li><strong>Adresse :</strong> 12 Rue du Président Édouard Herriot, 69002 Lyon</li>
         <li><strong>Téléphone :</strong> 04 78 23 45 67</li>
         <li><strong>Email :</strong> contact@beaumont-notaires.fr</li>
-        <li><strong>SIREN :</strong> 342 819 560 RCS Lyon — <strong>N° CRPCEN :</strong> 069042</li>
+        <li><strong>SIREN :</strong> 342 819 560 RCS Lyon, <strong>N° CRPCEN :</strong> 069042</li>
       </ul>
       <h3>Autorités de tutelle &amp; Médiation</h3>
       <p>L'office notarial relève de la <strong>Chambre Interdépartementale des Notaires du Rhône</strong> (58 Boulevard des Belges, 69006 Lyon) et du <strong>Conseil Supérieur du Notariat</strong> (60 Boulevard de la Tour-Maubourg, 75007 Paris).</p>
-      <p>Conformément aux articles L.616-1 et R.616-1 du Code de la consommation, en cas de litige non résolu avec un notaire, vous pouvez saisir gratuitement le <strong>Médiateur du notariat</strong> : 60 Boulevard de la Tour-Maubourg, 75007 Paris — <a href="https://mediateur-notariat.notaires.fr" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">mediateur-notariat.notaires.fr</a>.</p>
+      <p>Conformément aux articles L.616-1 et R.616-1 du Code de la consommation, en cas de litige non résolu avec un notaire, vous pouvez saisir gratuitement le <strong>Médiateur du notariat</strong> : 60 Boulevard de la Tour-Maubourg, 75007 Paris. Coordonnées et informations sur le <a href="https://mediateur-notariat.notaires.fr" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">site du médiateur</a>.</p>
     </div>
 
     <!-- Section 2 -->
@@ -134,7 +143,7 @@
 
       <div style="margin-top:1.25rem; padding:1.1rem 1.25rem; background:var(--cream); border:1px solid var(--cream-dark); border-radius:var(--radius-md); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem;">
         <div style="font-size:0.88rem; color:var(--navy);">
-          Statut actuel de votre choix : <strong id="cookie-status-label">—</strong>
+          Statut actuel de votre choix : <strong id="cookie-status-label">Non défini</strong>
         </div>
         <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
           <button type="button" class="btn btn-primary" id="pref-accept" style="padding:0.5rem 1rem; font-size:0.78rem;">Accepter</button>
@@ -150,7 +159,7 @@
     <!-- Section 4 -->
     <div class="mentions-section">
       <h2><i class="fa-solid fa-scale-balanced" style="color:var(--gold); margin-right:.5rem"></i>4. Propriété intellectuelle</h2>
-      <p>Les photographies utilisées sur ce site proviennent de la plateforme <strong>Unsplash</strong>. Les polices de caractères (Playfair Display, Inter) sont distribuées via Google Fonts. Les icônes sont fournies par Font Awesome.</p>
+      <p>Les photographies utilisées sur ce site proviennent de la plateforme <strong>Unsplash</strong>. Les polices de caractères (Spectral, Source Sans 3) sont distribuées via Google Fonts. Les icônes sont fournies par Font Awesome.</p>
       <p>Toute reproduction totale ou partielle du contenu est soumise aux droits applicables et à l'autorisation préalable de l'éditeur.</p>
     </div>
 
@@ -182,7 +191,7 @@
             <div class="logo-emblem">B</div>
             <div class="logo-text">
               <span class="logo-name">Beaumont &amp; Associés</span>
-              <span class="logo-subtitle">Notaires Associés — Lyon</span>
+              <span class="logo-subtitle">Notaires associés à Lyon</span>
             </div>
           </div>
           <p class="footer-desc">

@@ -1,4 +1,4 @@
-# Beaumont & Associés — Site Notarial
+# Beaumont & Associés : site notarial
 
 > Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE CREATORWEB** (David Laverne).  
 > Développé par **Hajar Boumezgane**.
@@ -9,7 +9,7 @@
 
 ## Présentation du projet
 
-J'ai conçu et développé de bout en bout un site vitrine professionnel pour une étude notariale fictive, **Beaumont & Associés**, basée à Lyon. L'objectif était de produire un site complet, accessible, optimisé SEO, et déployable en statique — sans base de données ni back-end.
+J'ai conçu et développé de bout en bout un site vitrine professionnel pour une étude notariale fictive, **Beaumont & Associés**, basée à Lyon. L'objectif était de produire un site complet, accessible, optimisé SEO et déployable en statique, sans base de données ni back-end.
 
 Le projet couvre : architecture multi-pages, design system cohérent, composants JavaScript interactifs, simulateur de frais notariaux en React, optimisation SEO/accessibilité, et intégration d'une carte OpenStreetMap.
 
@@ -27,7 +27,7 @@ Le projet couvre : architecture multi-pages, design system cohérent, composants
 | Hébergement | GitHub Pages |
 | Versioning | Git |
 | SEO structuré | Schema.org JSON-LD |
-| Accessibilité | RGAA — skip-link, focus-visible, contrastes WCAG AA |
+| Accessibilité | RGAA : skip-link, focus-visible, contrastes WCAG AA |
 
 ---
 
@@ -79,22 +79,22 @@ notaire-beaumont/
 
 ## Pages développées
 
-### `index.html` — Page d'accueil
+### `index.html`  : Page d'accueil
 
 La page principale est organisée en sections distinctes :
 
-- **Navigation** — barre fixe avec logo, menu hamburger mobile, lien "Prendre RDV" en CTA doré
-- **Hero** — fond navy en dégradé CSS (sans image pour de meilleures performances), titre principal + accroche, deux boutons d'action
-- **Présentation** — histoire du cabinet, chiffres clés animés au scroll (39 ans, 3 notaires, 1200+ dossiers, 98% satisfaction)
-- **Services** — grille de 6 cartes de domaines d'expertise, chacune linkée vers sa page dédiée
-- **Équipe** — 3 notaires avec photo Unsplash, spécialité, et bouton de prise de RDV avec pré-remplissage du formulaire via paramètre URL (`?notaire=X`)
-- **Valeurs** — section editoriale sur le positionnement du cabinet
-- **Actualités** — 3 articles récents en cards, avec lien vers le blog
-- **Contact** — formulaire avec sélecteur de notaire, type de demande, case RGPD obligatoire
-- **Carte** — iframe OpenStreetMap pointant sur Lyon 2e
-- **Footer** — liens légaux, réseaux, coordonnées, copyright
+- **Navigation**  : barre fixe avec logo, menu hamburger mobile, lien "Prendre RDV" en CTA doré
+- **Hero**  : fond navy en dégradé CSS (sans image pour de meilleures performances), titre principal + accroche, deux boutons d'action
+- **Présentation :** histoire du cabinet, chiffres clés animés au scroll (39 ans, 3 notaires, 1200+ dossiers, 98% satisfaction)
+- **Services :** grille de 6 cartes de domaines d'expertise, chacune linkée vers sa page dédiée
+- **Équipe**  : 3 notaires avec photo Unsplash, spécialité, et bouton de prise de RDV avec pré-remplissage du formulaire via paramètre URL (`?notaire=X`)
+- **Valeurs :** section éditoriale sur le positionnement du cabinet
+- **Actualités**  : 3 articles récents en cards, avec lien vers le blog
+- **Contact**  : formulaire avec sélecteur de notaire, type de demande, case RGPD obligatoire
+- **Carte**  : iframe OpenStreetMap pointant sur Lyon 2e
+- **Footer**  : liens légaux, réseaux, coordonnées, copyright
 
-### `tarifs.html` — Simulateur de frais notariaux
+### `tarifs.html`  : Simulateur de frais notariaux
 
 J'ai intégré un composant **React 18** chargé via CDN (sans Node.js ni webpack) pour proposer un simulateur interactif de frais notariaux :
 
@@ -111,7 +111,7 @@ Le composant `SimulatorApp` utilise :
 
 La modal affiche un récapitulatif complet avec case RGPD et état de succès après envoi.
 
-### `services/` — 6 pages de domaines
+### `services/`  : 6 pages de domaines
 
 Chaque page service est structurée avec :
 - Un header hero propre à la spécialité
@@ -122,7 +122,7 @@ Chaque page service est structurée avec :
   ```
 - La navigation et le footer communs
 
-### `actualites/` — Blog filtrable
+### `actualites/`  : Blog filtrable
 
 La page `actualites/index.html` embarque un système de filtre par catégorie entièrement en JavaScript vanilla :
 
@@ -174,7 +174,7 @@ Ces tokens sont également exportés en `design-tokens.json` au format **Figma T
 
 ---
 
-## JavaScript — Fonctionnalités
+## JavaScript : Fonctionnalités
 
 Le fichier `script.js` gère l'ensemble de l'interactivité sans dépendance externe :
 
@@ -272,8 +272,8 @@ btnAccept.addEventListener('click', () => {
 - Formulaire avec `<label>` associés et messages d'erreur accessibles
 
 ### Fichiers SEO
-- `sitemap.xml` — liste toutes les pages avec `<lastmod>` et `<priority>`
-- `robots.txt` — autorise tous les crawlers, pointe vers le sitemap
+- `sitemap.xml`  : liste toutes les pages avec `<lastmod>` et `<priority>`
+- `robots.txt` : autorise tous les crawlers et pointe vers le sitemap
 
 ---
 
@@ -281,23 +281,23 @@ btnAccept.addEventListener('click', () => {
 
 J'ai également développé un thème WordPress complet dans `wordpress-theme/beaumont-notaires/`, non déployé mais inclus pour démontrer la maîtrise des deux environnements :
 
-- `functions.php` — enregistrement du thème, CPTs `service` et `notaire`, enqueueing des assets, JSON-LD dynamique
-- `front-page.php` — template homepage avec WP_Query pour les services et notaires
-- `single-service.php` — template article de service
-- `page-tarifs.php` — template page tarifs avec React embarqué
-- `header.php` / `footer.php` — composants réutilisables
+- `functions.php` : enregistrement du thème, CPTs `service` et `notaire`, enqueueing des assets, JSON-LD dynamique
+- `front-page.php`  : template homepage avec WP_Query pour les services et notaires
+- `single-service.php`  : template article de service
+- `page-tarifs.php`  : template page tarifs avec React embarqué
+- `header.php` / `footer.php`  : composants réutilisables
 
 ---
 
 ## Déploiement
 
-Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Aucune compilation nécessaire — tous les fichiers sont en HTML/CSS/JS natif.
+Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Aucune compilation n'est nécessaire. Tous les fichiers sont en HTML/CSS/JS natif.
 
 ---
 
 ## Auteure
 
 **Hajar Boumezgane**  
-Développeuse web — [GitHub @Hajar-BH](https://github.com/Hajar-BH)
+Développeuse web | [GitHub @Hajar-BH](https://github.com/Hajar-BH)
 
 *Projet réalisé dans le cadre d'un test technique pour THE CREATORWEB - novembre 2026*

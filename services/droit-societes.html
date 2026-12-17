@@ -12,25 +12,33 @@
 </head>
 <body>
 
-  <nav id="navbar" class="scrolled" aria-label="Navigation principale">
+  <nav id="navbar" aria-label="Navigation principale">
     <div class="nav-container">
       <a href="../index.html" class="nav-logo" aria-label="Accueil Beaumont & Associés">
-        <div class="logo-emblem" aria-hidden="true">B</div>
+        <div class="logo-emblem" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="37" height="37" stroke="#1d2b3a" stroke-width="1.5"/>
+            <rect x="4.5" y="4.5" width="31" height="31" stroke="#8c7248" stroke-width="0.9"/>
+            <text x="20" y="25" text-anchor="middle" font-family="Spectral, Georgia, serif" font-size="13.5" font-weight="600" fill="#1d2b3a">B&amp;A</text>
+          </svg>
+        </div>
         <div class="logo-text">
           <span class="logo-name">Beaumont &amp; Associés</span>
-          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+          <span class="logo-subtitle">Office notarial à Lyon 2e</span>
         </div>
       </a>
       <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-menu" id="nav-menu" role="menubar">
-        <li role="none"><a href="../index.html#presentation" class="nav-link" role="menuitem">Cabinet</a></li>
-        <li role="none"><a href="../index.html#services"     class="nav-link active" role="menuitem">Services</a></li>
+        <li role="none"><a href="../index.html#presentation" class="nav-link" role="menuitem">L'étude</a></li>
+        <li role="none"><a href="../index.html#services"     class="nav-link" role="menuitem">Compétences</a></li>
         <li role="none"><a href="../index.html#equipe"       class="nav-link" role="menuitem">Équipe</a></li>
         <li role="none"><a href="../actualites/index.html"   class="nav-link" role="menuitem">Actualités</a></li>
         <li role="none"><a href="../tarifs.html"             class="nav-link" role="menuitem">Tarifs</a></li>
-        <li role="none"><a href="../index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem">Prendre RDV</a></li>
+        <li role="none"><a href="../index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem" id="nav-contact-btn">Prendre rendez-vous</a></li>
+      
+        <li class="language-switch" role="none" aria-label="Langue du site"><a href="droit-societes.html" lang="fr" aria-current="page">FR</a><a href="../en/services/index.html#business" lang="en">EN</a></li>
       </ul>
     </div>
   </nav>
@@ -77,7 +85,7 @@
             <div class="logo-emblem">B</div>
             <div class="logo-text">
               <span class="logo-name">Beaumont &amp; Associés</span>
-              <span class="logo-subtitle">Notaires Associés — Lyon</span>
+              <span class="logo-subtitle">Notaires associés à Lyon</span>
             </div>
           </div>
           <p class="footer-desc">Étude notariale familiale au cœur de Lyon depuis 1987. Expertise, discrétion et engagement au service de vos projets de vie les plus importants.</p>

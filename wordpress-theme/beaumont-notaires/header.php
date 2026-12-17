@@ -22,7 +22,7 @@
 			<div class="logo-emblem" aria-hidden="true">B</div>
 			<div class="logo-text">
 				<span class="logo-name">Beaumont &amp; Associés</span>
-				<span class="logo-subtitle">Notaires Associés — Lyon</span>
+				<span class="logo-subtitle">Notaires associés à Lyon</span>
 			</div>
 		</a>
 

@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a2744'/><text x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' fill='%23c9a84c'>B</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%231d2b3a'/><rect x='4' y='4' width='32' height='32' fill='none' stroke='%238c7248' stroke-width='1.5'/><text x='20' y='25' text-anchor='middle' font-size='14' font-family='Georgia,serif' fill='%23ffffff'>B</text></svg>">
   <style>
     .tarifs-grid {
       display: grid;
@@ -23,15 +23,16 @@
       padding: 1.75rem;
     }
     .tarif-card-icon {
-      width: 44px;
-      height: 44px;
+      width: 40px;
+      height: 40px;
       border-radius: var(--radius-sm);
-      background: var(--navy);
-      color: var(--gold);
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--navy);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.1rem;
+      font-size: 1rem;
       margin-bottom: 1rem;
     }
     .tarif-card h3 {
@@ -46,17 +47,15 @@
     .sim-box {
       background: var(--navy-dark);
       color: var(--white);
-      border-radius: var(--radius-lg);
-      padding: 2.5rem;
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
       margin: 2.5rem 0 3rem;
-      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--navy);
     }
     .sim-box h2 {
       color: var(--white);
       margin-top: 0;
-    }
-    .sim-box h2::after {
-      background: var(--gold);
+      border-bottom-color: rgba(255,255,255,0.16);
     }
     .sim-intro {
       color: rgba(255,255,255,0.72) !important;
@@ -294,15 +293,36 @@
   </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Barre d'information -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 12 Rue du Président Édouard Herriot, 69002 Lyon</span>
+        <span><i class="fa-regular fa-clock" aria-hidden="true"></i> Lun – Ven : 9h00 – 18h00 &bull; Sam : 9h00 – 12h00</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+33478234567"><i class="fa-solid fa-phone" aria-hidden="true"></i> 04 78 23 45 67</a>
+        <a href="mailto:contact@beaumont-notaires.fr"><i class="fa-regular fa-envelope" aria-hidden="true"></i> contact@beaumont-notaires.fr</a>
+      </div>
+    </div>
+  </div>
 
   <!-- NAVIGATION -->
-  <nav id="navbar" class="scrolled" aria-label="Navigation principale">
+  <nav id="navbar" aria-label="Navigation principale">
     <div class="nav-container">
       <a href="index.html" class="nav-logo" aria-label="Accueil Beaumont & Associés">
-        <div class="logo-emblem" aria-hidden="true">B</div>
+        <div class="logo-emblem" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="37" height="37" stroke="#1d2b3a" stroke-width="1.5"/>
+            <rect x="4.5" y="4.5" width="31" height="31" stroke="#8c7248" stroke-width="0.9"/>
+            <text x="20" y="25" text-anchor="middle" font-family="Spectral, Georgia, serif" font-size="13.5" font-weight="600" fill="#1d2b3a">B&amp;A</text>
+          </svg>
+        </div>
         <div class="logo-text">
           <span class="logo-name">Beaumont &amp; Associés</span>
-          <span class="logo-subtitle">Notaires Associés — Lyon</span>
+          <span class="logo-subtitle">Office notarial à Lyon 2e</span>
         </div>
       </a>
 
@@ -311,12 +331,14 @@
       </button>
 
       <ul class="nav-menu" id="nav-menu" role="menubar">
-        <li role="none"><a href="index.html#presentation" class="nav-link" role="menuitem">Cabinet</a></li>
-        <li role="none"><a href="index.html#services"     class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="index.html#presentation" class="nav-link" role="menuitem">L'étude</a></li>
+        <li role="none"><a href="index.html#services"     class="nav-link" role="menuitem">Compétences</a></li>
         <li role="none"><a href="index.html#equipe"       class="nav-link" role="menuitem">Équipe</a></li>
         <li role="none"><a href="actualites/index.html"   class="nav-link" role="menuitem">Actualités</a></li>
         <li role="none"><a href="tarifs.html"             class="nav-link active" role="menuitem">Tarifs</a></li>
-        <li role="none"><a href="index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem">Prendre RDV</a></li>
+        <li role="none"><a href="index.html#contact"      class="nav-link nav-cta btn btn-primary" role="menuitem" id="nav-contact-btn">Prendre rendez-vous</a></li>
+      
+        <li class="language-switch" role="none" aria-label="Langue du site"><a href="tarifs.html" lang="fr" aria-current="page">FR</a><a href="en/tarifs.html" lang="en">EN</a></li>
       </ul>
     </div>
   </nav>
@@ -331,7 +353,7 @@
   </header>
 
   <!-- CONTENU -->
-  <main class="page-content">
+  <main id="main-content" class="page-content">
     <a href="index.html" class="btn btn-navy"><i class="fa-solid fa-arrow-left"></i> Retour à l'accueil</a>
 
     <h2>Comment se composent les frais d'acte ?</h2>
@@ -340,17 +362,17 @@
     <div class="tarifs-grid">
       <div class="tarif-card">
         <div class="tarif-card-icon"><i class="fa-solid fa-landmark"></i></div>
-        <h3>1. Droits et taxes (~80&nbsp;%)</h3>
+        <h3>Droits et taxes (~80&nbsp;%)</h3>
         <p>Droits d'enregistrement, taxe de publicité foncière et contribution de sécurité immobilière reversés directement au Trésor public.</p>
       </div>
       <div class="tarif-card">
         <div class="tarif-card-icon"><i class="fa-solid fa-folder-open"></i></div>
-        <h3>2. Débours (~10&nbsp;%)</h3>
+        <h3>Débours (~10&nbsp;%)</h3>
         <p>Sommes avancées par l'étude pour rémunérer les intervenants externes et obtenir les documents administratifs (cadastre, état hypothécaire, géomètre).</p>
       </div>
       <div class="tarif-card">
         <div class="tarif-card-icon"><i class="fa-solid fa-scale-balanced"></i></div>
-        <h3>3. Émoluments (~10&nbsp;%)</h3>
+        <h3>Émoluments (~10&nbsp;%)</h3>
         <p>Rémunération du notaire fixée par décret national pour les actes réglementés (ventes immobilières, donations, successions, contrats de mariage).</p>
       </div>
     </div>
@@ -389,7 +411,7 @@
       <div class="est-recap" id="est-recap">
         <span>Bien : <strong id="recap-type">Logement ancien</strong></span>
         <span>Prix : <strong id="recap-prix">300 000 €</strong></span>
-        <span>Estimation : <strong id="recap-total">—</strong></span>
+        <span>Estimation : <strong id="recap-total">À calculer</strong></span>
       </div>
 
       <form id="est-form" novalidate>
@@ -421,8 +443,8 @@
         <div class="form-group">
           <label for="est-operation">Type d'acte / opération</label>
           <select id="est-operation" name="operation">
-            <option value="ancien">Acquisition immobilière — Ancien</option>
-            <option value="neuf">Acquisition immobilière — Neuf / VEFA</option>
+            <option value="ancien">Acquisition immobilière (ancien)</option>
+            <option value="neuf">Acquisition immobilière (neuf, VEFA)</option>
             <option value="societe">Droit des sociétés / Bail commercial</option>
             <option value="famille">Donation / Succession / Contrat de mariage</option>
             <option value="autre">Autre demande de devis</option>
@@ -468,7 +490,7 @@
             <div class="logo-emblem">B</div>
             <div class="logo-text">
               <span class="logo-name">Beaumont &amp; Associés</span>
-              <span class="logo-subtitle">Notaires Associés — Lyon</span>
+              <span class="logo-subtitle">Notaires associés à Lyon</span>
             </div>
           </div>
           <p class="footer-desc">

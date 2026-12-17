@@ -3,6 +3,45 @@
 (function () {
   'use strict';
 
+  // Language switcher for French pages. English service and article detail
+  // pages are grouped into translated reference pages with matching anchors.
+  const scriptUrl = document.currentScript && document.currentScript.src;
+  const navMenuForLanguage = document.getElementById('nav-menu');
+  if (scriptUrl && navMenuForLanguage && !navMenuForLanguage.querySelector('.language-switch')) {
+    const siteRoot = new URL('.', scriptUrl);
+    const currentPath = window.location.pathname.slice(siteRoot.pathname.length) || 'index.html';
+    const englishPages = {
+      'index.html': 'index.html',
+      'tarifs.html': 'tarifs.html',
+      'mentions-legales.html': 'mentions-legales.html',
+      'services/droit-immobilier.html': 'services/index.html#property',
+      'services/droit-famille.html': 'services/index.html#family',
+      'services/successions.html': 'services/index.html#inheritance',
+      'services/donations-testament.html': 'services/index.html#gifts-wills',
+      'services/droit-societes.html': 'services/index.html#business',
+      'services/droit-international.html': 'services/index.html#international',
+      'actualites/index.html': 'actualites/index.html',
+      'actualites/anticiper-sa-succession.html': 'actualites/index.html#inheritance-planning',
+      'actualites/pacs-ou-mariage.html': 'actualites/index.html#pacs-marriage',
+      'actualites/loi-finances-2025-immobilier.html': 'actualites/index.html#property-tax'
+    };
+    const languageItem = document.createElement('li');
+    languageItem.className = 'language-switch';
+    languageItem.setAttribute('role', 'none');
+    languageItem.setAttribute('aria-label', 'Langue du site');
+    const frenchLink = document.createElement('a');
+    frenchLink.href = new URL(currentPath, siteRoot).href;
+    frenchLink.lang = 'fr';
+    frenchLink.setAttribute('aria-current', 'page');
+    frenchLink.textContent = 'FR';
+    const englishLink = document.createElement('a');
+    englishLink.href = new URL(`en/${englishPages[currentPath] || 'index.html'}`, siteRoot).href;
+    englishLink.lang = 'en';
+    englishLink.textContent = 'EN';
+    languageItem.append(frenchLink, englishLink);
+    navMenuForLanguage.appendChild(languageItem);
+  }
+
   // Zoom léger sur le hero au chargement
   const heroBg = document.getElementById('hero-bg');
   if (heroBg) {
@@ -75,69 +114,6 @@
   );
 
   revealEls.forEach(el => revealObserver.observe(el));
-
-  // Apparition en cascade des cartes services
-  const staggerContainer = document.getElementById('services-grid');
-
-  if (staggerContainer) {
-    const staggerItems = staggerContainer.querySelectorAll('.service-card');
-    const staggerObserver = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting) {
-          staggerItems.forEach((item, i) => {
-            setTimeout(() => {
-              item.style.opacity   = '1';
-              item.style.transform = 'translateY(0)';
-              item.style.transition = `opacity 0.6s ease ${i * 0.1}s, transform 0.6s ease ${i * 0.1}s`;
-            }, i * 80);
-          });
-          staggerObserver.unobserve(staggerContainer);
-        }
-      },
-      { threshold: 0.1 }
-    );
-    staggerObserver.observe(staggerContainer);
-  }
-
-  // Compteurs animés
-  const counters = document.querySelectorAll('.chiffre-num[data-target]');
-
-  function animateCounter(el) {
-    const target   = parseInt(el.dataset.target, 10);
-    const suffix   = el.dataset.suffix || '';
-    const duration = 2000;
-    const step     = 16;
-    const steps    = duration / step;
-    const inc      = target / steps;
-    let current    = 0;
-
-    const timer = setInterval(() => {
-      current += inc;
-      if (current >= target) {
-        current = target;
-        clearInterval(timer);
-      }
-      el.textContent = formatNumber(Math.floor(current)) + suffix;
-    }, step);
-  }
-
-  function formatNumber(n) {
-    return n >= 1000 ? n.toLocaleString('fr-FR') : n;
-  }
-
-  const counterObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          counterObserver.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  counters.forEach(c => counterObserver.observe(c));
 
   // Bouton retour en haut
   const scrollTopBtn = document.getElementById('scrollTop');
@@ -379,14 +355,59 @@
     });
   });
 
-  // Effet parallaxe sur le hero
-  const heroBgEl = document.querySelector('.hero-bg');
-  if (heroBgEl) {
-    window.addEventListener('scroll', () => {
-      if (window.scrollY < window.innerHeight) {
-        heroBgEl.style.transform = `scale(1) translateY(${window.scrollY * 0.25}px)`;
+  // Carte OpenStreetMap avec recherche d'adresse et recentrage
+  const osmIframe = document.getElementById('osm-map-iframe');
+  if (osmIframe) {
+    const OFFICE_LAT = 45.7634;
+    const OFFICE_LNG = 4.8342;
+    const OFFICE_LABEL = 'Beaumont & Associes - 12 Rue du President Edouard Herriot, 69002 Lyon';
+    const searchInput = document.getElementById('map-search-input');
+    const searchBtn = document.getElementById('map-search-btn');
+    const recenterBtn = document.getElementById('map-recenter-btn');
+    const pinLabel = document.getElementById('map-pin-label');
+
+    function setMapCoords(lat, lng, label) {
+      const deltaLng = 0.0062;
+      const deltaLat = 0.0040;
+      const bbox = `${(lng - deltaLng).toFixed(4)}%2C${(lat - deltaLat).toFixed(4)}%2C${(lng + deltaLng).toFixed(4)}%2C${(lat + deltaLat).toFixed(4)}`;
+      osmIframe.src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat.toFixed(4)}%2C${lng.toFixed(4)}`;
+      if (pinLabel && label) pinLabel.textContent = label;
+    }
+
+    async function searchAddress() {
+      const query = searchInput ? searchInput.value.trim() : '';
+      if (!query || !searchBtn) return;
+      searchBtn.disabled = true;
+      searchBtn.textContent = 'Recherche...';
+      try {
+        const response = await fetch(`https://api-adresse.data.gouv.fr/search/?q=${encodeURIComponent(query)}&limit=1`);
+        const data = await response.json();
+        const feature = data.features && data.features[0];
+        if (feature) {
+          const [lng, lat] = feature.geometry.coordinates;
+          setMapCoords(lat, lng, feature.properties.label);
+        } else {
+          alert('Adresse introuvable. Essayez avec une ville ou un code postal.');
+        }
+      } catch (error) {
+        alert("Impossible de contacter le service de recherche d'adresse.");
+      } finally {
+        searchBtn.disabled = false;
+        searchBtn.textContent = 'Chercher';
       }
-    }, { passive: true });
+    }
+
+    searchBtn && searchBtn.addEventListener('click', searchAddress);
+    searchInput && searchInput.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        searchAddress();
+      }
+    });
+    recenterBtn && recenterBtn.addEventListener('click', () => {
+      setMapCoords(OFFICE_LAT, OFFICE_LNG, OFFICE_LABEL);
+      if (searchInput) searchInput.value = '';
+    });
   }
 
 })();

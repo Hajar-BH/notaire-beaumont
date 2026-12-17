@@ -13,7 +13,7 @@
 					<div class="logo-emblem">B</div>
 					<div class="logo-text">
 						<span class="logo-name">Beaumont &amp; Associés</span>
-						<span class="logo-subtitle">Notaires Associés — Lyon</span>
+						<span class="logo-subtitle">Notaires associés à Lyon</span>
 					</div>
 				</div>
 				<p class="footer-desc">Étude notariale familiale au cœur de Lyon depuis 1987. Expertise, discrétion et engagement.</p>
