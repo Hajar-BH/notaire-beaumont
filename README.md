@@ -17,74 +17,7 @@ Le projet couvre : architecture multi-pages, design system cohérent, composants
 
 ## Stack technique
 
-| Couche | Technologie |
-|---|---|
-| Structure | HTML5 sémantique, balises `hreflang` FR / EN |
-| Style | CSS3 (custom properties, Grid, Flexbox, responsive) |
-| Interactivité | JavaScript ES6+ (vanilla, sans framework) |
-| Simulateur de frais | React 18 (via CDN, `React.createElement`) |
-| Carte | OpenStreetMap + API Adresse (`api-adresse.data.gouv.fr`) |
-| Hébergement | GitHub Pages |
-| Versioning | Git |
-| SEO structuré | Schema.org JSON-LD (`Notary`), `sitemap.xml`, `robots.txt` |
-| Accessibilité | Skip-link, `:focus-visible`, ARIA, contrastes WCAG AA |
-
----
-
-## Architecture des fichiers
-
-```text
-notaire-beaumont/
-│
-├── index.html                  # Page d'accueil complète (FR)
-├── tarifs.html                 # Page Tarifs & simulateur (React)
-├── mentions-legales.html       # Mentions légales & cookies
-├── 404.html                    # Page d'erreur personnalisée
-│
-├── style.css                   # Design system global
-├── script.js                   # JavaScript principal
-├── hero-carousel.js            # Carrousel photos du bandeau d'accueil
-│
-├── services/
-│   ├── droit-immobilier.html
-│   ├── droit-famille.html
-│   ├── successions.html
-│   ├── donations-testament.html
-│   ├── droit-societes.html
-│   └── droit-international.html
-│
-├── actualites/
-│   ├── index.html              # Blog filtrable par catégorie
-│   ├── loi-finances-2025-immobilier.html
-│   ├── anticiper-succession.html
-│   └── pacs-ou-mariage.html
-│
-├── en/                         # Version anglaise (FR / EN)
-│   ├── index.html
-│   ├── tarifs.html
-│   ├── mentions-legales.html
-│   ├── 404.html
-│   ├── services/index.html
-│   └── actualites/index.html
-│
-├── wordpress-theme/
-│   └── beaumont-notaires/      # Thème WordPress (portfolio)
-│       ├── style.css
-│       ├── functions.php
-│       ├── header.php
-│       ├── footer.php
-│       ├── front-page.php
-│       ├── single-service.php
-│       ├── page-tarifs.php
-│       └── 404.php
-│
-├── design-tokens.json          # Tokens Figma (Tokens Studio)
-├── sitemap.xml
-├── robots.txt
-└── .gitignore
-```
-
----
+Le site est réalisé en HTML5, CSS3 et JavaScript natif. Le simulateur de frais utilise React 18 via CDN. La carte s'appuie sur OpenStreetMap et l'API Adresse. Le site est hébergé sur GitHub Pages.
 
 ## Pages développées
 
