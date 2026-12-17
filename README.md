@@ -1,17 +1,17 @@
-# Beaumont & Associés : site notarial
+# Beaumont & Associés - Site d'étude notariale
 
-> Site vitrine d'une étude notariale fictive développé dans le cadre d'un test technique pour le poste de développeur web chez **THE CREATORWEB** (David Laverne).  
-> Développé par **Hajar Boumezgane**.
+Site vitrine d'une étude notariale réalisé dans le cadre d'un test technique pour **THE CR.....WEB**.  
+Développé par **Hajar Boumezgane**.
 
-🌐 **Démo live :** [https://hajar-bh.github.io/notaire-beaumont/](https://hajar-bh.github.io/notaire-beaumont/)
+- **Site en ligne :** https://hajar-bh.github.io/notaire-beaumont/
+- **Version anglaise :** https://hajar-bh.github.io/notaire-beaumont/en/
 
 ---
 
 ## Présentation du projet
 
-J'ai conçu et développé de bout en bout un site vitrine professionnel pour une étude notariale fictive, **Beaumont & Associés**, basée à Lyon. L'objectif était de produire un site complet, accessible, optimisé SEO et déployable en statique, sans base de données ni back-end.
-
-Le projet couvre : architecture multi-pages, design system cohérent, composants JavaScript interactifs, simulateur de frais notariaux en React, optimisation SEO/accessibilité, et intégration d'une carte OpenStreetMap.
+Conception et intégration d'un site vitrine complet et bilingue (FR / EN) pour une étude notariale lyonnaise, **Beaumont & Associés**.  
+L'objectif était de proposer une interface sobre et institutionnelle fidèle aux codes du notariat français, tout en intégrant des outils pratiques pour les visiteurs : simulateur de frais d'acquisition, recherche d'adresse sur carte et prise de rendez-vous pré-remplie.
 
 ---
 
@@ -19,32 +19,30 @@ Le projet couvre : architecture multi-pages, design system cohérent, composants
 
 | Couche | Technologie |
 |---|---|
-| Structure | HTML5 sémantique |
-| Style | CSS3 (custom properties, Grid, Flexbox, animations) |
-| Interactivité | JavaScript ES6+ (vanilla, sans framework) |
-| Simulateur de frais | React 18 (via CDN, Babel standalone) |
-| Carte | OpenStreetMap + iframe |
+| Structure | HTML5 sémantique, balises `hreflang` FR / EN |
+| Style | CSS3 (variables CSS, Grid, Flexbox, responsive) |
+| Interactivité | JavaScript ES6+ vanilla (`script.js`, `hero-carousel.js`) |
+| Simulateur de frais | React 18 (`React.createElement` via CDN, sans build) |
+| Carte & géocodage | OpenStreetMap + API Adresse (`api-adresse.data.gouv.fr`) |
+| SEO & données structurées | Schema.org JSON-LD (`Notary`), `sitemap.xml`, `robots.txt` |
+| Accessibilité | Skip-link, `:focus-visible`, ARIA, contrastes vérifiés |
 | Hébergement | GitHub Pages |
-| Versioning | Git |
-| SEO structuré | Schema.org JSON-LD |
-| Accessibilité | RGAA : skip-link, focus-visible, contrastes WCAG AA |
 
 ---
 
-## Architecture des fichiers
+## Arborescence du projet
 
-```
+```text
 notaire-beaumont/
-│
-├── index.html                  # Page d'accueil complète
-├── tarifs.html                 # Simulateur de frais (React)
-├── mentions-legales.html       # Mentions légales & cookies
+├── index.html                  # Accueil FR (présentation, compétences, équipe, tarifs, contact)
+├── tarifs.html                 # Page dédiée Tarifs & simulateur
+├── mentions-legales.html       # Mentions légales, RGPD & gestion des cookies
 ├── 404.html                    # Page d'erreur personnalisée
+├── style.css                   # Charte graphique et styles globaux
+├── script.js                   # Navigation, formulaire, cookies, carte OpenStreetMap
+├── hero-carousel.js            # Carrousel photos du bandeau d'accueil
 │
-├── style.css                   # Design system global
-├── script.js                   # JavaScript principal
-│
-├── services/
+├── services/                   # 6 fiches de domaines d'expertise (FR)
 │   ├── droit-immobilier.html
 │   ├── droit-famille.html
 │   ├── successions.html
@@ -52,246 +50,73 @@ notaire-beaumont/
 │   ├── droit-societes.html
 │   └── droit-international.html
 │
-├── actualites/
-│   ├── index.html              # Blog filtrable par catégorie
-│   ├── loi-finances.html
-│   ├── anticiper-succession.html
+├── actualites/                 # Veille juridique & fiches pratiques (FR)
+│   ├── index.html              # Liste filtrable par catégorie
+│   ├── loi-finances-2025-immobilier.html
+│   ├── anticiper-sa-succession.html
 │   └── pacs-ou-mariage.html
 │
-├── wordpress-theme/
-│   └── beaumont-notaires/      # Thème WordPress (portfolio)
-│       ├── style.css
-│       ├── functions.php
-│       ├── header.php
-│       ├── footer.php
-│       ├── front-page.php
-│       ├── single-service.php
-│       ├── page-tarifs.php
-│       └── 404.php
+├── en/                         # Version anglaise complète
+│   ├── index.html
+│   ├── tarifs.html
+│   ├── mentions-legales.html
+│   ├── 404.html
+│   ├── services/index.html
+│   └── actualites/index.html
 │
-├── design-tokens.json          # Tokens Figma (Tokens Studio)
+├── wordpress-theme/
+│   └── beaumont-notaires/      # Structure de thème WordPress sur mesure (portfolio)
+│
+├── design-tokens.json
 ├── sitemap.xml
-├── robots.txt
-└── .gitignore
+└── robots.txt
 ```
 
 ---
 
-## Pages développées
+## Fonctionnalités principales
 
-### `index.html`  : Page d'accueil
+### 1. Identité institutionnelle & navigation bilingue (FR / EN)
+- Barre supérieure d'informations (adresse à Lyon 2e, horaires, téléphone, courriel).
+- En-tête blanc fixe avec monogramme SVG `B&A` et sélecteur de langue **FR / EN** avec balises `hreflang`.
+- Mise en page pleine largeur (`--page-gutter`) avec bandeau d'accès rapides.
 
-La page principale est organisée en sections distinctes :
+### 2. Carrousel photo & fiches équipe interactives
+- **Bandeau principal :** galerie de 3 photographies avec légende dynamique mise à jour en direct (`hero-carousel.js`).
+- **Compétences :** 6 cartes avec mise en relief au survol (`:hover`) et lien vers chaque fiche détaillée.
+- **Équipe :** 3 portraits avec affichage d'une présentation détaillée en superposition bleue translucide au survol (`:hover` et `:focus-within`), plus pré-remplissage du formulaire de rendez-vous selon le notaire choisi (`?sujet=...&notaire=...`).
 
-- **Navigation**  : barre fixe avec logo, menu hamburger mobile, lien "Prendre RDV" en CTA doré
-- **Hero**  : fond navy en dégradé CSS (sans image pour de meilleures performances), titre principal + accroche, deux boutons d'action
-- **Présentation :** histoire du cabinet, chiffres clés animés au scroll (39 ans, 3 notaires, 1200+ dossiers, 98% satisfaction)
-- **Services :** grille de 6 cartes de domaines d'expertise, chacune linkée vers sa page dédiée
-- **Équipe**  : 3 notaires avec photo Unsplash, spécialité, et bouton de prise de RDV avec pré-remplissage du formulaire via paramètre URL (`?notaire=X`)
-- **Valeurs :** section éditoriale sur le positionnement du cabinet
-- **Actualités**  : 3 articles récents en cards, avec lien vers le blog
-- **Contact**  : formulaire avec sélecteur de notaire, type de demande, case RGPD obligatoire
-- **Carte**  : iframe OpenStreetMap pointant sur Lyon 2e
-- **Footer**  : liens légaux, réseaux, coordonnées, copyright
+### 3. Simulateur de frais notariaux (React 18) & modale d'estimation
+- Intégré directement dans la section `#tarifs` de `index.html` (ainsi que sur `tarifs.html` et en version anglaise).
+- Calcul en temps réel via `useState` et `useMemo` : droits et taxes (ancien vs neuf / VEFA), émoluments par tranches dégressives (+ TVA 20 %) et débours estimés.
+- Bouton **Demander une estimation** ouvrant une modale claire qui reprend automatiquement les valeurs de la simulation.
 
-### `tarifs.html`  : Simulateur de frais notariaux
+### 4. Formulaire de contact & carte OpenStreetMap interactive
+- Validation en temps réel des champs obligatoires et consentement RGPD.
+- Carte **OpenStreetMap** avec barre de recherche d'adresse connectée à l'API officielle française `api-adresse.data.gouv.fr` et bouton **Recentrer** sur l'étude.
 
-J'ai intégré un composant **React 18** chargé via CDN (sans Node.js ni webpack) pour proposer un simulateur interactif de frais notariaux :
-
-```html
-<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-```
-
-Le composant `SimulatorApp` utilise :
-- `useState` pour gérer les champs du formulaire et l'état de la modal
-- `useMemo` pour recalculer les frais à chaque changement de valeur
-- `useEffect` pour le focus trap dans la modal et la gestion clavier (Escape)
-
-La modal affiche un récapitulatif complet avec case RGPD et état de succès après envoi.
-
-### `services/`  : 6 pages de domaines
-
-Chaque page service est structurée avec :
-- Un header hero propre à la spécialité
-- Le détail des prestations associées
-- Un encart CTA qui pré-remplit le formulaire de contact via paramètre URL :
-  ```
-  index.html?sujet=immobilier&notaire=beaumont
-  ```
-- La navigation et le footer communs
-
-### `actualites/`  : Blog filtrable
-
-La page `actualites/index.html` embarque un système de filtre par catégorie entièrement en JavaScript vanilla :
-
-```javascript
-document.querySelectorAll('.filter-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const category = btn.dataset.filter;
-    document.querySelectorAll('.article-card').forEach(card => {
-      card.style.display =
-        category === 'all' || card.dataset.category === category
-          ? 'block' : 'none';
-    });
-  });
-});
-```
-
-### `mentions-legales.html`
-
-Page complète comprenant :
-- Identification SELARL (SIREN, CRPCEN, Chambre des Notaires du Rhône, CSN)
-- Éditeur et hébergeur
-- Politique de confidentialité RGPD
-- Gestionnaire de préférences cookies (accepter/refuser les traceurs analytiques)
+### 5. Accessibilité, RGPD & SEO
+- Lien d'évitement (*skip-link*), navigation clavier complète, attributs `aria-live` sur les zones dynamiques.
+- Bandeau de consentement aux cookies (`localStorage`) avec gestionnaire de préférences dans `mentions-legales.html`.
+- Données structurées Schema.org (`Notary`) en JSON-LD, `sitemap.xml` et `robots.txt`.
 
 ---
 
-## Design system
-
-Toutes les couleurs, typographies et espacements sont définis en **CSS custom properties** au niveau `:root` :
+## Design system (`style.css`)
 
 ```css
 :root {
-  --navy:    #1a2744;   /* couleur principale */
-  --gold:    #c9a84c;   /* accent doré */
-  --cream:   #faf8f3;   /* fond clair */
-  --white:   #ffffff;
-  --gray-light: #f5f5f5;
+  --navy:       #1d2b3a;
+  --navy-dark:  #141e29;
+  --gold:       #c9a84c;
+  --gold-dark:  #6d5734;
+  --cream:      #f6f7f9;
+  --border:     #e2e6ec;
 
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-sans:  'Inter', system-ui, sans-serif;
-
-  --transition: 0.3s ease;
-  --shadow-md: 0 4px 20px rgba(0,0,0,0.1);
-  --radius-lg: 12px;
+  --ff-serif: 'Spectral', Georgia, serif;
+  --ff-sans:  'Source Sans 3', system-ui, -apple-system, sans-serif;
 }
 ```
-
-Ces tokens sont également exportés en `design-tokens.json` au format **Figma Tokens Studio** pour une éventuelle intégration dans un workflow design-dev.
-
----
-
-## JavaScript : Fonctionnalités
-
-Le fichier `script.js` gère l'ensemble de l'interactivité sans dépendance externe :
-
-### Navigation
-```javascript
-// Navbar qui change de style au scroll
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 50);
-});
-
-// Menu hamburger mobile
-hamburger.addEventListener('click', () => {
-  navMenu.classList.toggle('open');
-  hamburger.setAttribute('aria-expanded',
-    navMenu.classList.contains('open'));
-});
-```
-
-### Animations au scroll (Intersection Observer)
-```javascript
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-```
-
-### Compteurs animés
-```javascript
-function animateCounter(el) {
-  const target = parseInt(el.dataset.target);
-  let current = 0;
-  const step = target / 60;
-  const timer = setInterval(() => {
-    current += step;
-    if (current >= target) { current = target; clearInterval(timer); }
-    el.textContent = Math.floor(current).toLocaleString('fr-FR');
-  }, 16);
-}
-```
-
-### Pré-remplissage du formulaire de contact
-```javascript
-const params = new URLSearchParams(window.location.search);
-if (params.get('sujet'))   document.getElementById('sujet').value   = params.get('sujet');
-if (params.get('notaire')) document.getElementById('notaire').value = params.get('notaire');
-```
-
-### Gestion des cookies RGPD
-```javascript
-// Le bandeau s'affiche uniquement si aucun choix n'est enregistré
-if (!localStorage.getItem('cookie-consent')) {
-  cookieBanner.style.display = 'flex';
-}
-
-btnAccept.addEventListener('click', () => {
-  localStorage.setItem('cookie-consent', 'accepted');
-  cookieBanner.style.display = 'none';
-  loadAnalytics(); // charge GA4/Matomo après consentement
-});
-```
-
----
-
-## SEO & Accessibilité
-
-### Schema.org JSON-LD
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Notary",
-  "name": "Beaumont & Associés",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "12 Rue du Président Édouard Herriot",
-    "addressLocality": "Lyon",
-    "postalCode": "69002",
-    "addressCountry": "FR"
-  },
-  "telephone": "+33 4 72 00 00 00",
-  "url": "https://hajar-bh.github.io/notaire-beaumont/"
-}
-```
-
-### Accessibilité RGAA
-- Skip-link en début de page pour les lecteurs d'écran
-- Toutes les images ont un attribut `alt` descriptif
-- Focus visible via `:focus-visible` (pas de `outline: none` global)
-- Contraste couleurs vérifié WCAG AA (navy #1a2744 sur blanc)
-- Rôles ARIA sur le menu hamburger (`aria-expanded`, `aria-controls`)
-- Formulaire avec `<label>` associés et messages d'erreur accessibles
-
-### Fichiers SEO
-- `sitemap.xml`  : liste toutes les pages avec `<lastmod>` et `<priority>`
-- `robots.txt` : autorise tous les crawlers et pointe vers le sitemap
-
----
-
-## Thème WordPress (bonus)
-
-J'ai également développé un thème WordPress complet dans `wordpress-theme/beaumont-notaires/`, non déployé mais inclus pour démontrer la maîtrise des deux environnements :
-
-- `functions.php` : enregistrement du thème, CPTs `service` et `notaire`, enqueueing des assets, JSON-LD dynamique
-- `front-page.php`  : template homepage avec WP_Query pour les services et notaires
-- `single-service.php`  : template article de service
-- `page-tarifs.php`  : template page tarifs avec React embarqué
-- `header.php` / `footer.php`  : composants réutilisables
-
----
-
-## Déploiement
-
-Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Aucune compilation n'est nécessaire. Tous les fichiers sont en HTML/CSS/JS natif.
 
 ---
 
@@ -299,5 +124,3 @@ Le site est hébergé sur **GitHub Pages** (branche `main`, dossier racine). Auc
 
 **Hajar Boumezgane**  
 Développeuse web | [GitHub @Hajar-BH](https://github.com/Hajar-BH)
-
-*Projet réalisé dans le cadre d'un test technique pour THE CREATORWEB - novembre 2026*
